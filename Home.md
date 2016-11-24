@@ -1,7 +1,4 @@
-These WIKI pages explain how to install, use and extend the OnoM@p components.
-
-OnoM@p is a Spatial Data Infrastructure dedicated to noise monitoring based on volunteers measurements. OnoM@p relies on the NoiseCapture Android application developed for allowing each citizen to estimate its own noise exposure with its smartphone. 
-
+These WIKI pages explain the principle of the **whole system surrounding the NoiseCapture App**, that is called the OnoM@ap Spatial Data Infrastructure.
 
 ***
 
