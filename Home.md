@@ -9,6 +9,6 @@ OnoM@p is a Spatial Data Infrastructure dedicated to noise monitoring based on v
 
 OnoM@p is co-funded by the [ENERGIC-OD](http://www.energic-od.eu/) project and the French geographic portal  [GEOPAL](http://www.geopal.org/accueil) of the Pays de la Loire region.
 
-OnoM@p is a collaboration between two french research laboratories, the  [Environmental Acoustic Laboratory](http://www.lae.ifsttar.fr/)(Ifsttar) and the [DECIDE team of the Lab-STICC](http://www.lab-sticc.fr/en/teams/m-570-decide.htm) laboratory (CNRS).
+OnoM@p is a collaboration between two french research laboratories, the  [Environmental Acoustic Laboratory](http://www.lae.ifsttar.fr/) (Ifsttar) and the [DECIDE team of the Lab-STICC](http://www.lab-sticc.fr/en/teams/m-570-decide.htm) laboratory (CNRS).
 
 
