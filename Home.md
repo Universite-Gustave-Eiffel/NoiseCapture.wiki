@@ -1,7 +1,7 @@
-These WIKI pages explain the principle of the **whole system surrounding the NoiseCapture App**, that is called the OnoM@ap Spatial Data Infrastructure.
+These WIKI pages explain the principle of the **whole system surrounding the NoiseCapture App**, that is called the OnoMap Spatial Data Infrastructure.
 
-* One can suggest first to read the [**Introduction**](https://github.com/Ifsttar/NoiseCapture/wiki/1.-Introduction) in order to understand the problem of **noise annoyance** in the environment and what justified the development of a specific infrastructure (OnoM@p) for the production of collaborative noise maps.
-* The OnoM@p Spatial Data Infrastructure is then presented in the [**following page**](https://github.com/Ifsttar/NoiseCapture/wiki/2.-OnoM@p-SDI).
+* One can suggest first to read the [**Introduction**](https://github.com/Ifsttar/NoiseCapture/wiki/1.-Introduction) in order to understand the problem of **noise annoyance** in the environment and what justified the development of a specific infrastructure (OnoMap) for the production of collaborative noise maps.
+* The OnoMap Spatial Data Infrastructure is then presented in the [**following page**](https://github.com/Ifsttar/NoiseCapture/wiki/2.-OnoM@p-SDI).
 
 
 ***
