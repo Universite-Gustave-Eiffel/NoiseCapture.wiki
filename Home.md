@@ -15,3 +15,11 @@ OnoMap is a collaboration between two french research laboratories, the  [Enviro
 For more information about the NoiseCapture App and the OnoMap system, see the website [http://www.noise-planet.org](http://noise-planet.org).
 
 
+***
+
+### Citation
+
+If you want to cite NoiseCapture in a scientific paper (or else), please refers to this two articles:
+* https://www.degruyter.com/view/j/noise.2016.3.issue-1/noise-2016-0011/noise-2016-0011.xml
+* https://peerj.com/preprints/2273v2/ *(which will be extended in few weeks)*
+
