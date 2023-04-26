@@ -10,7 +10,7 @@ These WIKI pages explain the principle of the **whole system surrounding the Noi
 
 OnoMap is co-funded by the [ENERGIC-OD](http://www.energic-od.eu/) project and the French geographic portal  [GEOPAL](http://www.geopal.org/accueil) of the Pays de la Loire region.
 
-OnoMap is a collaboration between two french research laboratories, the  [Environmental Acoustic Laboratory](http://www.lae.ifsttar.fr/) (Ifsttar) and the [DECIDE team of the Lab-STICC](http://www.lab-sticc.fr/en/teams/m-570-decide.htm) laboratory (CNRS).
+OnoMap is a collaboration between two french research laboratories, the [Joint Research Unit in Environmental Acoustics](https://www.umrae.fr/en/) (UMRAE) and the [DECIDE team of the Lab-STICC](http://www.lab-sticc.fr/en/teams/m-570-decide.htm) laboratory (CNRS).
 
 For more information about the NoiseCapture App and the OnoMap system, see the website [http://www.noise-planet.org](http://noise-planet.org).
 
